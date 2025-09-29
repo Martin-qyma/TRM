@@ -1,0 +1,21 @@
+*.so
+build
+.coverage_*
+*.egg-info
+*~
+slurm*
+**/log
+**/place-config
+.vscode
+**/tb
+ckpt_idefics2
+**/wandb
+*.log
+ckpt_*
+**/ckpt
+.env
+**/__pycache__
+**/.ipynb_checkpoints
+*.pt
+.DS_Store
+* text=auto eol=lf
