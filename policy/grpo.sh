@@ -96,7 +96,7 @@ ACTOR_SAVE=""
 RM_LOAD=()
 # Input RM checkpoint (DeepSeek-R1-Distill-Qwen-32B)
 RM_LOAD+=("")
-# TRM checkpoint (download from provided link)
+# TRM checkpoint (download from https://huggingface.co/QiyaoMa/TRM)
 RM_LOAD+=("")
 RM_LOAD="${RM_LOAD[*]}"
 
